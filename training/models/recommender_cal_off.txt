@@ -1,0 +1,51 @@
+Macro F1: 0.5852
+
+                                                                                                                    precision    recall  f1-score   support
+
+                                                                                            Band external rotation       0.48      0.81      0.60        26
+                                                                                                      Cat-cow flow       0.40      1.00      0.57         2
+                                                                                             Chest squeeze push-up       0.33      0.54      0.41        13
+                                                                                            Child's pose breathing       1.00      0.80      0.89         5
+                                                                                                   Decline push-up       0.09      0.29      0.14         7
+                                                                                                   Diamond push-up       0.12      0.30      0.17        10
+                                                                                            Explosive clap push-up       0.71      0.81      0.76        21
+      For your next set, slow the lowering phase to three seconds and keep your hips level to reinforce alignment.       0.96      1.00      0.98        23
+                                                                                                   Incline push-up       0.19      0.60      0.29         5
+                                                                               Incline push-up with slow eccentric       0.84      0.86      0.85        65
+                         Include a short power drill to build explosiveness before returning to standard push-ups.       0.44      1.00      0.61         7
+                                                                                          Medicine ball chest pass       0.52      0.93      0.67        14
+                                                                                               Scapular wall slide       0.48      0.64      0.55        22
+                                                                                                  Standard push-up       0.05      0.14      0.08         7
+                                       Start the next round with a mobility drill to reclaim full range of motion.       0.76      1.00      0.86        19
+                                                                                                     Tempo push-up       0.31      0.62      0.41        13
+                                                                                             Thoracic spine opener       0.55      0.89      0.68        27
+                                                                                                 Wide-grip push-up       0.68      0.70      0.69        30
+Work in an active recovery interval-walk it off, shake out the arms, and reset your breathing before the next set.       0.67      1.00      0.80         2
+                                                                                          World's greatest stretch       0.60      0.89      0.72        36
+
+                                                                                                         micro avg       0.53      0.79      0.64       354
+                                                                                                         macro avg       0.51      0.74      0.59       354
+                                                                                                      weighted avg       0.61      0.79      0.67       354
+                                                                                                       samples avg       0.55      0.76      0.62       354
+
+Label distribution (label: positive examples):
+  Incline push-up with slow eccentric: 522
+  Band external rotation: 314
+  World's greatest stretch: 164
+  Wide-grip push-up: 151
+  Thoracic spine opener: 135
+  Tempo push-up: 103
+  Chest squeeze push-up: 102
+  Explosive clap push-up: 92
+  Scapular wall slide: 92
+  For your next set, slow the lowering phase to three seconds and keep your hips level to reinforce alignment.: 74
+  Medicine ball chest pass: 73
+  Child's pose breathing: 65
+  Start the next round with a mobility drill to reclaim full range of motion.: 56
+  Decline push-up: 55
+  Incline push-up: 55
+  Standard push-up: 55
+  Diamond push-up: 53
+  Cat-cow flow: 46
+  Include a short power drill to build explosiveness before returning to standard push-ups.: 26
+  Work in an active recovery interval-walk it off, shake out the arms, and reset your breathing before the next set.: 11

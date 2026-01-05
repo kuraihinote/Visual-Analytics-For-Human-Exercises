@@ -1,0 +1,14 @@
+﻿absl-py
+attrs
+numpy
+opencv-python
+protobuf
+six
+pandas
+matplotlib
+joblib
+scikit-learn
+mediapipe>=0.10 ; python_version < "3.13"
+# Optional: install tensorflow (>=2.13) to enable muscle engagement predictions. TensorFlow currently requires Python <= 3.12.
+streamlit
+pyttsx3
